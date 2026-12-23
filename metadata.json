@@ -1,0 +1,6 @@
+{
+  "name": "Trattoria Pizzeria Da Adolfo",
+  "description": "Menu digitale bilingue (IT/EN) per Trattoria Pizzeria Da Adolfo: antipasti, pizze rosse e bianche (Normale/Maxi), bibite, vini, bar e allergeni UE.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
