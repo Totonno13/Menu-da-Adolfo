@@ -1,6 +1,6 @@
 import heroPizzaImg from '@/src/assets/images/hero_pizza_forno_1797938791876.jpg';
 import diavolaImg from '@/src/assets/images/dish_diavola_1797938793834.jpg';
-import antipastoImg from '@/src/assets/images/antipasto_casa_calabria_1798018477474.jpg';
+import antipastoImg from '@/src/assets/images/antipasto_adolfo_studio_1798021384723.jpg';
 import spritzWineImg from '@/src/assets/images/dish_spritz_wine_1797938792920.jpg';
 
 import type {
